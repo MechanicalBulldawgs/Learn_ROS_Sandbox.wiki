@@ -1,2 +1,2 @@
 ### Keyboard Teleop Box
-This box allows users to teleoperate the simulated robot using the keyboard.  This box depends on the [turtlebot_teleop](http://wiki.ros.org/turtlebot_teleop) package, which can be obtained [here](http://wiki.ros.org/turtlebot/Tutorials/indigo/Installation).  To run the Keyboard Teleop Box use the terminal command: `roslaunch Learn_ROS_Sandbox keyboard_teleop_box.launch` 
+This box allows users to teleoperate the simulated robot using the keyboard.  This box depends on the [turtlebot_teleop](http://wiki.ros.org/turtlebot_teleop) package, which can be obtained [here](http://wiki.ros.org/turtlebot/Tutorials/indigo/Installation).  To run the Keyboard Teleop Box use the terminal command: <br/> `roslaunch Learn_ROS_Sandbox keyboard_teleop_box.launch` 
